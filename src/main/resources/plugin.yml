@@ -1,0 +1,21 @@
+name: DonutHomes
+main: com.zaylon.donut.homes.DonutHomes
+version: ${version}
+author: Zaylon
+api-version: '1.21.5'
+description: Homes GUI
+commands:
+  home:
+    description: Open homes or teleport to one
+    aliases: [homes]
+    usage: /home [number]
+  sethome:
+    description: Set a home
+    usage: /sethome [number]
+  delhome:
+    description: Delete a home
+    usage: /delhome <number>
+permissions:
+  homes.bypass:
+    description: Instant teleport, no countdown
+    default: op
